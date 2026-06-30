@@ -16,7 +16,7 @@ Dapp-Learning Improvement Proposal
 ## 如何使用
 + 当前**非邀请**，请不要提PR
 + 收到邀请后，请根据[模板](DLIP-template.md)来提交自己的Proposal。
-+ 提交文件命名格式为eip-draft_title_abbrev.md
++ 提交文件命名格式为dlip-draft_title_abbrev.md
 + DLIP的讨论，会放在[这里](https://github.com/rebase-network/Dapp-Learning/discussions)
 
 
